@@ -1,9 +1,9 @@
-# Escala Fácil — Baixa
+# Teste Escala (antes: Escala Fácil — Baixa)
 
 App de escalas da equipa (ficheiro HTML único, sem login, abre em qualquer browser).
 
 - `index.html` — a app completa (dados guardados no browser de cada utilizador, em localStorage).
 - Lojas: Baixa, Mercado, Famalicão, Serralves, Matosinhos.
-- Para publicar com GitHub Pages: Settings → Pages → publicar a partir da branch `main` (pasta raiz). Depois liga-se o domínio personalizado nesse mesmo sítio.
+- Publicado com GitHub Pages a partir da branch `main` (pasta raiz): https://cloud963.github.io/escala-facil/
 
-Versão atual: v5 (design novo, pesquisa, filtros, folgas, importar PDF, duas variações da escala).
+Versão atual: Teste Escala (férias por datas com bloqueio, imprimir a escala do mês por pessoa, upload de escala em PDF/Excel/CSV com pré-visualização, espaços por negócio, partilha em PDF/texto/impressão/Google Calendar).
